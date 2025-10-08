@@ -60,7 +60,7 @@ public class GerenciaBanco {
             } else if (opcao.equals("4")) {
                 System.out.println("Encerrando atendimento... Agradecemos por usar o JavaBank!");
             } else {
-                System.out.println("Opção inválida!");
+                System.out.println("Erro Opção inválida!");
             }
 
         } while (!opcao.equals("4"));
